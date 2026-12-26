@@ -8,13 +8,15 @@
 
 ## Executive Summary
 
+> **Correction, December 26, 2026:** The government changed how it reports ministry spending in 2015-16, so growth from 2011-12 to 2024-25 is not like for like. The 81.5% nominal and 3.8% real per-capita increases below use the figures as first published. On a like-for-like basis, nominal growth was about **66% to 68%** and real per-capita spending **fell by about 4% to 5%**. [Section 3.6](#36-effect-of-the-2015-16-reporting-change) shows the calculation. The charts have not been redrawn.
+
 This report examines 14 fiscal years of Alberta's operating expenditures (2011-12 through 2024-25), drawing on ministry-level data extracted from official provincial budget documents and supplemented with population and consumer price data from Statistics Canada.
 
-Over this period, total nominal operating expense rose from $34.2 billion to $62.0 billion, an increase of 81.5%. However, when adjusting for both population growth (29.6%) and inflation (34.9% cumulative CPI increase), real per-capita operating expenditure increased by only 3.8% — from $12,176 to $12,635 in constant 2024-25 dollars. This finding suggests that the substantial nominal growth in provincial spending has been driven overwhelmingly by demographic expansion and rising costs, rather than by an expansion in the level of government services delivered to each Albertan.
+Over this period, total nominal operating expense as first published rose from $34.2 billion to $62.0 billion, an increase of 81.5%. However, before correcting for the 2015-16 reporting change, and when adjusting for both population growth (29.6%) and inflation (34.9% cumulative CPI increase), real per-capita operating expenditure increased by only 3.8% — from $12,176 to $12,635 in constant 2024-25 dollars. This finding suggests that the substantial nominal growth in provincial spending has been driven overwhelmingly by demographic expansion and rising costs, rather than by an expansion in the level of government services delivered to each Albertan.
 
 Health expenditure continues to represent the single largest component of the operating budget, growing from 43.0% to 44.0% of total spending. Meanwhile, K-12 Education's share has contracted from 17.5% to 15.0%, raising questions about the adequacy of per-student funding in the context of rapid population growth.
 
-> **Note on data:** Figures for fiscal year 2024-25 are budget estimates. The most recent audited actuals available are from 2023-24 ($58.1 billion, real per-capita: $12,401, representing a 1.8% real increase over 2011-12).
+> **Note on data:** The first two years are not final results: 2011-12 is a forecast and 2012-13 is a budget estimate, both from the Budget 2012 Fiscal Plan. All later years, including 2024-25, are final results from annual or year-end reports.
 
 ---
 
@@ -54,10 +56,12 @@ To enable cross-year comparison, approximately 80 distinct ministry names — re
 
 | Indicator | 2011-12 | 2024-25 | Change |
 |-----------|---------|---------|--------|
-| Total Operating Expense (nominal) | $34.2B | $62.0B | +81.5% |
+| Total Operating Expense (nominal, as first published) | $34.2B | $62.0B | +81.5% |
 | Alberta Population (July midyear) | 3.79M | 4.91M | +29.6% |
 | Alberta CPI (2002=100) | 119.9 | 161.8 | +34.9% |
-| Real Per-Capita Spending (2024-25 $) | $12,176 | $12,635 | +3.8% |
+| Real Per-Capita Spending (2024-25 $, as first published) | $12,176 | $12,635 | +3.8% |
+
+The spending changes in Tables 1 and 2 include the 2015-16 reporting change. See [Section 3.6](#36-effect-of-the-2015-16-reporting-change).
 
 ### Table 2: Expenditure by Category
 
@@ -73,9 +77,9 @@ To enable cross-year comparison, approximately 80 distinct ministry names — re
 
 1. **Health expenditure** now represents 44 cents of every operating dollar and continues to grow as a share of the total budget. In nominal terms, per-capita health spending increased from $3,883 to $5,554. However, after adjusting for inflation, the real increase amounts to approximately 6% over the full 14-year period. The COVID-19 pandemic drove a notable acceleration in health expenditure beginning in 2019-20.
 
-2. **K-12 Education** has experienced a relative decline in budget share, falling from 17.5% to 15.0% of total operating expense. While nominal spending grew by 55%, this increase was largely absorbed by population growth and inflation. On a real per-capita basis, K-12 funding has remained effectively flat, which warrants further examination in the context of rising enrolment and classroom resource requirements.
+2. **K-12 Education** has experienced a relative decline in budget share, falling from 17.5% to 15.0% of total operating expense. While nominal spending grew by 55%, part of that is the 2015-16 reporting change; like for like, growth was about 38% to 39%, less than population growth and inflation combined. On a real per-capita basis, K-12 funding therefore fell, which warrants further examination in the context of rising enrolment and classroom resource requirements.
 
-3. **Advanced Education** recorded the largest relative increase at 138% nominal growth, with its budget share rising from 8.1% to 10.7%. This is attributable in part to funding restructuring that shifted certain capital grants into operating budgets, which should be considered when interpreting the trend.
+3. **Advanced Education** recorded the largest relative increase at 138% nominal growth, with its budget share rising from 8.1% to 10.7%. Most of this comes from the 2015-16 reporting change. Like for like, growth was about 29% to 31% ([Section 3.6](#36-effect-of-the-2015-16-reporting-change)).
 
 4. **Across governing administrations,** real per-capita spending peaked at $13,712 in fiscal year 2016-17 under the NDP government. Under the UCP government (2019-present), real per-capita spending has declined from that peak. By 2024-25, real per-capita expenditure ($12,635) is below the level recorded in 2015-16 ($13,153), despite the additional fiscal demands of the COVID-19 pandemic during the intervening years.
 
@@ -83,7 +87,7 @@ To enable cross-year comparison, approximately 80 distinct ministry names — re
 
 ## 3. Real Per-Capita Calculation
 
-The central finding of this report — that real per-capita spending grew by only 3.8% over 14 years — requires a transparent explanation of the underlying methodology.
+The calculation behind the 3.8% real per-capita increase, using figures as first published, requires a transparent explanation of the underlying methodology.
 
 ### 3.1 Input Data
 
@@ -144,6 +148,28 @@ The 81.5% nominal increase in operating expenditure can be attributed to three c
 | **Total (compounded)** | **81.5%** |
 
 This decomposition demonstrates that approximately 95% of the observed nominal spending growth is attributable to price-level changes and demographic expansion, rather than to an increase in per-person service provision.
+
+### 3.6 Effect of the 2015-16 Reporting Change
+
+The 2014-15 Annual Report gives total operating expense of $38,947M for 2014-15. The 2015-16 Annual Report gives $42,047M for the same year. The $3,100M difference is a change in reporting, not new spending, but it appears in this report as growth in 2015-16.
+
+| Measure | 2014-15, first published | 2014-15, one year later |
+|---|---:|---:|
+| Total operating expense | $38,947M | $42,047M |
+| Advanced Education | $2,695M | $4,966M |
+| Education (K-12) | $6,505M | $7,250M |
+| Health | $17,874M | $17,814M |
+
+No like-for-like figure for 2011-12 was found, so it is estimated in two ways: by raising it by the same percentage (8.0%) or by the same amount ($3,100M).
+
+| Measure, 2011-12 to 2024-25 | First published | Same percentage | Same amount |
+|---|---:|---:|---:|
+| 2011-12 operating expense | $34,175M | $36,895M | $37,275M |
+| Nominal growth | +81.5% | +68.1% | +66.4% |
+| 2011-12 real per-capita spending | $12,176 | $13,145 | $13,280 |
+| Real per-capita change | +3.8% | -3.9% | -4.9% |
+
+The same two methods put Advanced Education growth at about 29% to 31% instead of 138%, and K-12 Education growth at about 38% to 39% instead of 55%. These are estimates: they assume that the 2014-15 difference also applies to 2011-12. Comparisons between years from 2015-16 onward do not cross this change.
 
 ---
 
@@ -214,7 +240,7 @@ Figure 5 indexes all expenditure categories to a base value of 100 in 2011-12, e
 
 Key observations:
 
-- **Advanced Education** is a clear outlier, reaching an index value of approximately 240 by 2024-25 — well in excess of both population and inflation benchmarks.
+- **Advanced Education** is a clear outlier, reaching an index value of approximately 240 by 2024-25. Most of this comes from the 2015-16 reporting change, not new spending ([Section 3.6](#36-effect-of-the-2015-16-reporting-change)).
 - **Health** and **Social Services** followed similar trajectories through 2019-20, after which Health spending accelerated due to COVID-19 pressures while Social Services growth moderated.
 - **K-12 Education** has grown only marginally faster than the population line, indicating that per-capita K-12 expenditure has been essentially flat in nominal terms and has declined in real terms.
 - The **"Other"** category — comprising Justice, Infrastructure, Transportation, Agriculture, Energy, and remaining ministries — has broadly tracked the combined population-plus-inflation benchmark.
@@ -271,7 +297,7 @@ The Alberta provincial CPI is used rather than the national all-items CPI, as pr
 Ministry-level operating expenditure data was extracted from budget PDF documents using automated word-level extraction (pdfplumber library) with x-coordinate column analysis to correctly identify tabular data boundaries. All extracted data was validated through three independent checks:
 
 - **Internal consistency:** Extracted ministry subtotals were compared against "Total Operating Expense" rows printed in each budget document. Maximum deviation across all 14 years: 0.01%.
-- **Cross-year verification:** Prior-year actual figures reported in each budget were compared against the corresponding year's own budget document to confirm consistency.
+- **Cross-year verification:** Prior-year actual figures reported in each budget were compared against the corresponding year's own budget document. This does not hold for 2014-15, which was restated one year later ([Section 3.6](#36-effect-of-the-2015-16-reporting-change)).
 - **External ground truth:** Extracted values for 2023-24 and 2024-25 were cross-referenced against pre-extracted Excel-format data from Alberta Treasury Board and Finance.
 
 Special expenditure items — including COVID-19 Response and Recovery expenses (2019-20 through 2022-23), Climate Leadership Plan items (2016-17 through 2018-19), and Crude-by-Rail Transaction costs (2019-20 through 2021-22) — were identified and assigned to their respective analytical categories.
@@ -282,13 +308,13 @@ Special expenditure items — including COVID-19 Response and Recovery expenses 
 
 The following limitations should be considered when interpreting the findings of this analysis:
 
-1. **Budget estimates vs. audited actuals.** Fiscal year 2024-25 figures are budget estimates and may differ from final audited results. All other years use actual (audited) figures as reported in subsequent budget documents.
+1. **Forecast and estimate years.** 2011-12 is a forecast and 2012-13 is a budget estimate. The 2012-13 Annual Report later gave final totals of $34,096M and $36,312M, compared with $34,175M and $36,526M used here. All later years, including 2024-25, are final results.
 
 2. **Category normalization.** The mapping of ministry names to five analytical categories involves judgment, particularly for ministries with cross-cutting mandates (e.g., Community and Social Services, which includes both housing and income support functions). The normalization schema was designed for consistency and comparability, not to reflect the full complexity of ministerial mandates.
 
 3. **Operating expense only.** This analysis examines operating expenditure and excludes capital expenditure, debt servicing, and pension obligations. Total provincial expenditure is higher than the figures presented here.
 
-4. **Advanced Education restructuring.** The substantial growth in the Advanced Education category is attributable in part to accounting changes that moved certain post-secondary capital grants into operating budgets. This structural change complicates direct comparison with earlier years.
+4. **Reporting change in 2015-16.** Totals before and after 2015-16 are not on the same basis. Most of the apparent growth in Advanced Education comes from this change. [Section 3.6](#36-effect-of-the-2015-16-reporting-change) estimates its effect.
 
 5. **CPI as deflator.** The Consumer Price Index may not fully capture the cost pressures facing government service delivery, which is labour-intensive and subject to different cost dynamics than household consumption. A government-specific cost index would be more precise but is not publicly available on a consistent provincial basis.
 
