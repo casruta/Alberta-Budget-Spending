@@ -257,7 +257,7 @@ The Fiscal Plan narrative has corrected revenue-year comparisons, spending share
 <details>
 <summary><strong>Earlier operating-expense charts (6 figures)</strong></summary>
 
-These charts use earlier ministry operating-expense data, while the main report uses the later **2024–25 Final Results**. The earlier narrative labels 2024–25 a budget estimate. Its population and consumer-price inputs also differ from the main report, affecting spending-per-resident and inflation-adjusted comparisons. Ministry operating expense also differs in scope from the main report’s functional spending categories. The [input audit](Infrastructure%20Analysis/research/demography/existing_notebook_input_audit.csv) records the population and price differences.
+These charts use earlier ministry operating-expense data, while the main report uses the later **2024–25 Final Results**. Growth across 2015–16 in these charts includes a change in how the government reports ministry spending; the [original report](2011-2025%20Expense%20Analysis/README.md#36-effect-of-the-2015-16-reporting-change) estimates its effect. Its population and consumer-price inputs also differ from the main report, affecting spending-per-resident and inflation-adjusted comparisons. Ministry operating expense also differs in scope from the main report’s functional spending categories. The [input audit](Infrastructure%20Analysis/research/demography/existing_notebook_input_audit.csv) records the population and price differences.
 
 ### Fiscal overview, 2000–01 to 2024–25
 
