@@ -19,6 +19,8 @@ jobs:
           persist-credentials: false
       - name: Compare the data files with the approved list
         run: python3 -B .github/scripts/check_data.py
+      - name: Check the totals and the summary in the Data folder
+        run: python3 -B Data/explore_data.py --check
 
   power-bi:
     name: Power BI
