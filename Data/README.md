@@ -93,6 +93,8 @@ Many files in Budget PDFs are named "Budget" but are annual reports or year-end 
 4. **Later reports restate earlier years.** Each year here comes from its own year's report, so it can differ from the comparison column in the next report.
 5. **Two tables measure ministries differently.** ministry_expenses files hold operating expense. fiscal_plan_2026_ministry_expenses.csv holds total program expense, which is larger. The long table files those rows under "Operating", but they are total program expense too.
 6. **Small rounding gaps are normal.** Parts can differ from published totals by up to 4 million.
+7. **One ministry line combines two.** Executive Council in 2014-15 is 56, which is Executive Council (24) plus International and Intergovernmental Relations (32) in the report. Both belong to the Other group, so group totals are unaffected.
+8. **"COVID-19 Other" covers several ministries.** The 2019-20 report says its line includes Health, Advanced Education, Education and Treasury Board. These tables put all "COVID-19 Other" lines in the Other group.
 
 ## Checking and updating
 
